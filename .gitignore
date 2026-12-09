@@ -11,3 +11,4 @@ clipshift-release-key.jks
 .kotlin/
 logcat.txt
 .task/
+mise.local.toml
